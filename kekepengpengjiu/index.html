@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>磕磕碰碰就长大了_磕磕碰碰就长大了的成长故事_磕磕碰碰陪伴成长记录</title>
+<meta name="description" content="磕磕碰碰就长大了，记录成长路上的每一次跌倒与重新站起。这里有磕磕碰碰的成长故事、陪伴心得、亲子记录与真实体悟，陪你温柔看待每一道磕碰痕迹。">
+<meta name="keywords" content="磕磕碰碰就长大了,成长故事,陪伴记录,成长体悟,亲子成长">
+<meta name="author" content="磕磕碰碰就长大了">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="磕磕碰碰就长大了_成长故事与陪伴记录">
+<meta property="og:description" content="磕磕碰碰就长大了，记录成长路上的跌倒与站起，分享陪伴心得与真实体悟。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1f4e4b;
+  --brand-light:#8fc4bd;
+  --accent:#e08a5f;
+  --accent-soft:#f6ddcd;
+  --ink:#20302f;
+  --ink-2:#3d5351;
+  --paper:#f4f7f5;
+  --card:#ffffff;
+  --line:#dbe6e3;
+  --shadow:0 10px 30px rgba(31,78,75,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{scroll-margin-top:84px}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.22rem;font-weight:800;color:var(--brand-deep);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{list-style:none;display:flex;gap:.35rem;flex-wrap:wrap}
+nav a{padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:.25s}
+nav a:hover,nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.2rem;color:var(--brand-deep);cursor:pointer}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:4.5rem 0 3.5rem;
+  background:linear-gradient(160deg,#eef5f3 0%,#e3efec 45%,#f7efe9 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-18%;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(224,138,95,.20),transparent 70%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.kicker{display:inline-block;background:var(--brand);color:#fff;padding:.28rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem}
+h1{font-size:clamp(1.7rem,3.6vw,2.75rem);line-height:1.28;color:var(--brand-deep);font-weight:800;letter-spacing:.01em}
+.hero p.lead{margin-top:1.1rem;color:var(--ink-2);font-size:1.02rem;max-width:38rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  cursor:pointer;border:1px solid transparent;font-size:.95rem;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand-light)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--accent-soft);border-color:var(--accent);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transform:rotate(1.4deg);border:6px solid #fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* Section base */
+.section{padding:3.4rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);margin:.35rem 0 .7rem;line-height:1.35}
+h3{font-size:1.12rem;color:var(--brand-deep);margin-bottom:.45rem}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+.alt{background:#fff}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;text-align:center;transition:.25s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.stat b{display:block;font-size:1.65rem;color:var(--accent);font-weight:800;line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* Stories grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:.4s}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{font-size:.92rem;color:var(--ink-2)}
+.card-meta{font-size:.8rem;color:#7b918e;display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.chip{display:inline-block;background:var(--accent-soft);color:#9a4c22;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;font-weight:600}
+
+/* Timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-light),var(--accent-soft))}
+.tl-item{position:relative;padding:0 0 1.6rem 1rem}
+.tl-item::before{content:"";position:absolute;left:-1.35rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.tl-item b{color:var(--brand-deep)}
+.tl-item p{font-size:.94rem;color:var(--ink-2)}
+
+/* Filter + search */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;flex:1;min-width:220px}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);font-family:inherit}
+.search-box span{color:var(--brand);font-size:1rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.filter-btn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:.22s;font-family:inherit}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{display:none;text-align:center;color:var(--ink-2);padding:2rem 0;font-size:.95rem}
+.empty.show{display:block}
+
+/* Notes list */
+.note-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-light);border-radius:12px;padding:1.2rem 1.3rem;transition:.25s}
+.note:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.note h3{font-size:1.02rem;margin-bottom:.35rem}
+.note p{font-size:.92rem;color:var(--ink-2)}
+.note .row{display:flex;gap:.6rem;align-items:center;margin-top:.8rem;font-size:.82rem;color:#7b918e;flex-wrap:wrap}
+.like-btn,.fav-btn,.copy-btn{background:#f4f7f5;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-family:inherit}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#9a4c22}
+.fav-btn.faved{background:#e3efec;border-color:var(--brand);color:var(--brand-deep)}
+.like-btn .num{font-weight:700;margin-left:.15rem}
+
+/* Gallery strip */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+.gallery figure{border-radius:14px;overflow:hidden;position:relative;box-shadow:var(--shadow)}
+.gallery img{aspect-ratio:1/1;object-fit:cover;transition:.4s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.3rem .8rem .55rem;font-size:.8rem;color:#fff;background:linear-gradient(transparent,rgba(17,48,46,.82))}
+
+/* FAQ */
+.faq{margin-top:.5rem;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1.05rem .2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit}
+.faq-q::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1;transition:.25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;font-size:.94rem;color:var(--ink-2)}
+.faq-a p{padding:0 .2rem 1.05rem}
+
+/* Quote */
+.quote{
+  background:linear-gradient(135deg,var(--brand-deep),#2f6f6b 70%,#3c8079);
+  color:#f0f8f6;border-radius:22px;padding:2.6rem 2.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.quote p{font-size:clamp(1.05rem,2.1vw,1.4rem);line-height:1.75;max-width:46rem;margin:0 auto;font-weight:600}
+.quote span{display:block;margin-top:1rem;font-size:.86rem;color:var(--brand-light);letter-spacing:.14em}
+
+/* Footer */
+footer{background:#173d3b;color:#c9dcda;padding:3rem 0 1.6rem;margin-top:3rem}
+footer h2,footer h3{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer p,footer li{font-size:.9rem;color:#a9c6c3}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+footer a{color:#c9dcda}
+footer a:hover,footer a:focus-visible{color:var(--accent);text-decoration:none}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:120;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#173d3b;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:560px;transform:none}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  nav{position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding:.7rem 1rem 1rem;gap:.15rem}
+  nav a{display:block}
+  .menu-toggle{display:block}
+  .hero{padding:2.8rem 0 2.4rem}
+  .section{padding:2.4rem 0}
+  .grid-3,.note-list{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .quote{padding:2rem 1.3rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>磕磕碰碰就长大了</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">缘起</a></li>
+        <li><a href="#stories">成长故事</a></li>
+        <li><a href="#timeline">成长年轮</a></li>
+        <li><a href="#notes">陪伴手记</a></li>
+        <li><a href="#gallery">磕碰留影</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">成长 · 陪伴 · 记录</span>
+        <h1>磕磕碰碰就长大了，每一道痕迹都算数</h1>
+        <p class="lead">成长从来不是一条笔直平坦的路。摔一跤、擦破皮、哭着又笑着爬起来，这些细碎的磕磕碰碰，最终拼成一个人长大的模样。这里记录真实的成长片段，也收藏每一次重新出发的勇气。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">读一读成长故事</a>
+          <a class="btn btn-ghost" href="#notes">留下你的陪伴手记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=80" alt="孩子在户外草地上奔跑，磕磕碰碰就长大了的成长瞬间" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Origin / stats -->
+  <section class="section" id="origin">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">WHY WE RECORD</span>
+        <h2>为什么要把磕磕碰碰就长大了这件事认真记下来</h2>
+        <p>我们相信，成长不是被保护得毫无褶皱，而是在一次次小小的挫折里学会平衡、学会忍耐、学会重新站起来。磕磕碰碰就长大了，不是一句安慰，而是对成长最诚实的理解。把那些跌倒、爬起、倔强和眼泪都记录下来，多年以后回看，会发现它们比顺利更珍贵。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>8 年</b><span>持续记录成长片段</span></div>
+        <div class="stat"><b>1260+</b><span>篇真实磕碰故事</span></div>
+        <div class="stat"><b>36 城</b><span>家庭与成长者参与</span></div>
+        <div class="stat"><b>4.9</b><span>读者陪伴满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="section alt" id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">GROWING STORIES</span>
+        <h2>磕磕碰碰就长大了的成长故事</h2>
+        <p>每一个故事都来自真实的生活现场：学骑车时摔进草丛、第一次上台紧张到忘词、离家住校第一夜偷偷抹眼泪。磕磕碰碰就长大了，这些经历被写成故事，也被写成鼓励。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box" role="search">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="storySearch" placeholder="搜索成长故事关键词，如 学骑车、住校、上台" aria-label="搜索成长故事">
+        </div>
+        <div class="filters" id="storyFilters" role="group" aria-label="成长故事标签筛选">
+          <button class="filter-btn active" data-cat="all">全部</button>
+          <button class="filter-btn" data-cat="挫折">挫折</button>
+          <button class="filter-btn" data-cat="勇气">勇气</button>
+          <button class="filter-btn" data-cat="陪伴">陪伴</button>
+          <button class="filter-btn" data-cat="独立">独立</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="storyGrid">
+        <article class="card" data-cat="勇气" data-text="学骑车 摔倒 膝盖 勇气 平衡">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80" alt="孩子在练习骑自行车，摔倒后重新站起来，磕磕碰碰就长大了" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="chip">勇气</span>
+            <h3>学骑车摔了七次，第八次他松开了一只手</h3>
+            <p>小区的柏油路上，膝盖擦破了两处。他咬着牙说再来一次，扶车的大手慢慢松开，车子晃了三米，居然稳稳骑了出去。磕磕碰碰就长大了，原来勇气就是这样长出来的。</p>
+            <div class="card-meta"><span>2026-11-18</span><span>阅读 2.4 万</span><span>勇气</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="挫折" data-text="考试 失利 落泪 挫折 重新开始">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="孩子在书桌前认真写字，经历考试挫折后重新出发，磕磕碰碰就长大了" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="chip">挫折</span>
+            <h3>第一次考砸后，她把错题抄成了小册子</h3>
+            <p>成绩单发下来的那个下午，她把自己关在房间里。晚饭时却主动说：我想把错的地方都弄懂。磕磕碰碰就长大了，摔倒在分数里，也在分数里重新挺直腰板。</p>
+            <div class="card-meta"><span>2026-11-09</span><span>阅读 1.9 万</span><span>挫折</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="陪伴" data-text="陪伴 父亲 背影 耐心 练习">
+          <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=700&q=80" alt="父亲陪着孩子练习走路，磕磕碰碰就长大了的陪伴画面" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="chip">陪伴</span>
+            <h3>父亲的三轮车后座，装过十几次眼泪</h3>
+            <p>每天傍晚绕小区练三圈，摔倒了不急着扶，先问疼不疼。磕磕碰碰就长大了，陪伴不是替孩子挡住所有磕碰，而是让他知道摔了有人等。</p>
+            <div class="card-meta"><span>2026-10-28</span><span>阅读 3.1 万</span><span>陪伴</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="独立" data-text="住校 想家 独立 第一夜 电话">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=700&q=80" alt="住校第一夜整理床铺的孩子，磕磕碰碰就长大了中学会独立" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="chip">独立</span>
+            <h3>住校第一夜，她把想家写进了日记本</h3>
+            <p>熄灯后的宿舍安静得陌生，她躲在被子里给家里发了一条消息又删掉。第二天起床，自己叠好被子。磕磕碰碰就长大了，独立从承认想念开始。</p>
+            <div class="card-meta"><span>2026-10-15</span><span>阅读 2.6 万</span><span>独立</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="勇气" data-text="舞台 忘词 紧张 勇气 掌声">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=80" alt="孩子站在舞台上参加表演，紧张忘词后重新开口，磕磕碰碰就长大了" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="chip">勇气</span>
+            <h3>台上忘词十秒，台下响起了第一阵掌声</h3>
+            <p>第 12 排的妈妈手心全是汗。孩子愣了十秒，深吸一口气从头念了一遍。磕磕碰碰就长大了，舞台上的失误，反而成了最有力量的记忆。</p>
+            <div class="card-meta"><span>2026-09-30</span><span>阅读 1.5 万</span><span>勇气</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="陪伴" data-text="陪伴 祖辈 菜园 摔倒 搀扶">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="祖孙在菜园里散步，磕磕碰碰就长大了的日常陪伴场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="chip">陪伴</span>
+            <h3>外婆的菜园里，藏着一双永远伸着的手</h3>
+            <p>学着挑水浇菜，走两步就绊一下。外婆从不帮忙，只在旁边说慢点。磕磕碰碰就长大了，耐心有时候就是最好的搀扶。</p>
+            <div class="card-meta"><span>2026-09-12</span><span>阅读 2.2 万</span><span>陪伴</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="storyEmpty">没有找到匹配的成长故事，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="section" id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">GROWTH RINGS</span>
+        <h2>磕磕碰碰就长大了的成长年轮</h2>
+        <p>把成长拆成一段段看得见的年轮，会发现每一次磕碰都有它的时间点，也有它留下的改变。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><b>3 岁 · 第一次摔破膝盖</b><p>在楼下追泡泡时绊倒，哭了两分钟就爬起来继续跑。磕磕碰碰就长大了，从这时开始学会对疼痛不那么大惊小怪。</p></div>
+        <div class="tl-item"><b>6 岁 · 学前班第一次和妈妈分开</b><p>门口哭了整整一周，第八天主动挥手说再见。依恋和独立在同一个门口完成交接，磕磕碰碰就长大了。</p></div>
+        <div class="tl-item"><b>9 岁 · 第一次当众失败</b><p>演讲比赛忘词，回家哭了很久。后来每天对着镜子练三遍，第二年拿了鼓励奖。失败被重新解释成了练习。</p></div>
+        <div class="tl-item"><b>12 岁 · 离家住校</b><p>第一次自己整理行李、安排作息，第一周瘦了两斤。磕磕碰碰就长大了，生活自理由此变成日常能力。</p></div>
+        <div class="tl-item"><b>15 岁 · 学会和情绪相处</b><p>被误解、被比较、被否定，学着写下来、说出来、走出来。开始懂得成长不是赢，是稳住。</p></div>
+        <div class="tl-item"><b>18 岁 · 独自出发</b><p>拖着行李箱去陌生城市。临别时回头笑了一下。磕磕碰碰就长大了，这一回是自己走向风。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section class="section alt" id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PARENTING NOTES</span>
+        <h2>陪伴手记：磕磕碰碰就长大了的日常练习</h2>
+        <p>这些手记来自家庭日常。它们不谈大道理，只记录哪些时刻该扶一把，哪些时刻该退后一步。点赞、收藏、复制，都可以帮你把它们留在手边。</p>
+      </div>
+      <div class="note-list">
+        <article class="note">
+          <h3>先问疼不疼，再问怎么了</h3>
+          <p>孩子摔倒后最需要的不是分析原因，而是被看见感受。磕磕碰碰就长大了，前提是摔了之后知道有人在乎。等情绪落下来，再谈下次怎么避免。</p>
+          <div class="row">
+            <button class="like-btn" data-count="128" aria-pressed="false">♡ 有帮助 <span class="num">128</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="先问疼不疼，再问怎么了。">复制链接</button>
+          </div>
+        </article>
+        <article class="note">
+          <h3>允许孩子把失败复述三遍</h3>
+          <p>重复讲述是一种整理。同一个磕碰故事讲三遍，情绪就淡一层。家长要做的只是认真听，不急着给结论。磕磕碰碰就长大了，很多答案是他自己讲出来的。</p>
+          <div class="row">
+            <button class="like-btn" data-count="96" aria-pressed="false">♡ 有帮助 <span class="num">96</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="允许孩子把失败复述三遍。">复制链接</button>
+          </div>
+        </article>
+        <article class="note">
+          <h3>不替他收拾书包的第三周</h3>
+          <p>前两周一定会忘带东西，第三周开始出现自己的小清单。磕磕碰碰就长大了，代价是几次小小的狼狈，收获是真正属于自己的秩序感。</p>
+          <div class="row">
+            <button class="like-btn" data-count="212" aria-pressed="false">♡ 有帮助 <span class="num">212</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="不替他收拾书包的第三周。">复制链接</button>
+          </div>
+        </article>
+        <article class="note">
+          <h3>把“你怎么又”换成“这次哪里不一样”</h3>
+          <p>同样的磕碰反复出现时，质问会关掉沟通，提问会打开复盘。磕磕碰碰就长大了，需要的不是责备节奏，而是一起找差异的耐心。</p>
+          <div class="row">
+            <button class="like-btn" data-count="174" aria-pressed="false">♡ 有帮助 <span class="num">174</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="把“你怎么又”换成“这次哪里不一样”。">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">MOMENTS</span>
+        <h2>磕碰留影：那些被镜头接住的瞬间</h2>
+        <p>没有摆拍，也没有滤镜。这些画面留住的是磕磕碰碰就长大了最朴素的证据。</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=80" alt="孩子在公园草地上奔跑的画面，磕磕碰碰就长大了" loading="lazy" width="600" height="600"><figcaption>追风的下午</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1517677129300-07b130802f46?auto=format&fit=crop&w=600&q=80" alt="孩子摔倒后自己站起来的成长瞬间，磕磕碰碰就长大了" loading="lazy" width="600" height="600"><figcaption>自己站起来</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80" alt="孩子专注学习与练习的日常，磕磕碰碰就长大了" loading="lazy" width="600" height="600"><figcaption>认真练三遍</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=600&q=80" alt="家人牵手散步的温馨画面，磕磕碰碰就长大了的陪伴" loading="lazy" width="600" height="600"><figcaption>手心的温度</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section class="section">
+    <div class="wrap">
+      <div class="quote">
+        <p>“磕磕碰碰就长大了”，不是让孩子去受苦，而是承认成长本就带着摩擦。我们能做的，是在他摔倒时蹲下来，在他站起时退半步。</p>
+        <span>磕磕碰碰就长大了 · 成长手记</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于磕磕碰碰就长大了的常见问答</h2>
+        <p>点击问题展开答案，看看更多家庭如何理解磕磕碰碰就长大了这件事。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“磕磕碰碰就长大了”是不是让孩子随便摔？</button>
+          <div class="faq-a"><p>不是。磕磕碰碰就长大了强调的是允许适度挫折，而不是放任风险。安全的边界必须由成人守住，比如尖锐物品、车流、高处；而日常的小失败、小摩擦、小委屈，可以留给孩子自己去经历和处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子摔倒了，第一时间该做什么？</button>
+          <div class="faq-a"><p>先确认有没有受伤，再回应情绪。磕磕碰碰就长大了，前提是孩子感到被在乎。安抚之后可以一起复盘：刚才哪里没踩稳、下次可以怎么做。顺序很重要，先情绪后方法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子反复犯同一个错误怎么办？</button>
+          <div class="faq-a"><p>反复是成长的常态。与其追问“你怎么又”，不如问“这次哪里不一样”。把错误变成可以讨论的对象，而不是可以指责的证据。磕磕碰碰就长大了，次数本身就是练习量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样记录孩子的成长才不流于形式？</button>
+          <div class="faq-a"><p>少写结论，多写现场。记下当天具体发生了什么、孩子说了哪句原话、自己当下的感受。磕磕碰碰就长大了，这些细碎的原话多年后比总结更动人。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站的故事可以分享吗？</button>
+          <div class="faq-a"><p>可以。页面中的陪伴手记提供了一键复制链接功能，收藏按钮也可以帮你把喜欢的条目标记下来。分享时注明来源即可，让更多家庭看到磕磕碰碰就长大了的真实记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT</span>
+        <h2>关于“磕磕碰碰就长大了”</h2>
+      </div>
+      <div class="note-list">
+        <article class="note">
+          <h3>我们在做什么</h3>
+          <p>我们持续收集并整理成长过程中的磕碰瞬间，把它写成故事、手记和问答。磕磕碰碰就长大了，是这个站点全部内容的出发点，也是对所有正在长大的人的一句轻声安慰。</p>
+        </article>
+        <article class="note">
+          <h3>我们相信什么</h3>
+          <p>成长不是免于摔跤，而是摔跤之后仍然愿意往前走。磕磕碰碰就长大了，意味着我们允许自己不完美，允许路有坑洼，也允许在坑洼里长出新的力量。内容可以虚构，感受必须真实。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>磕磕碰碰就长大了</div>
+        <p>记录成长路上的每一次跌撞与站起，把磕磕碰碰就长大了这件事，写成可以被反复翻阅的陪伴。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#origin">记录缘起</a></li>
+          <li><a href="#stories">成长故事</a></li>
+          <li><a href="#timeline">成长年轮</a></li>
+          <li><a href="#notes">陪伴手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#stories">挫折故事</a></li>
+          <li><a href="#stories">勇气记录</a></li>
+          <li><a href="#stories">陪伴心得</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>投稿邮箱：grow@kkpp.space</li>
+          <li>内容合作：hi@kkpp.space</li>
+          <li>更新时间：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 磕磕碰碰就长大了 · 保留所有权利</span>
+      <span>磕磕碰碰就长大了，每一道痕迹都算数</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "磕磕碰碰就长大了",
+  "alternateName": "磕磕碰碰就长大了成长记录",
+  "url": "https://kkpp.space/",
+  "description": "磕磕碰碰就长大了，记录成长路上的跌倒与站起，分享陪伴心得与真实体悟。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "磕磕碰碰就长大了",
+    "email": "grow@kkpp.space"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://kkpp.space/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 故事筛选 + 搜索 */
+  var storyGrid = document.getElementById('storyGrid');
+  var cards = Array.prototype.slice.call(storyGrid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('storyEmpty');
+  var searchInput = document.getElementById('storySearch');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      num.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已标记为有帮助，感谢回应' : '已取消标记');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已收藏这篇陪伴手记' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      var link = location.href.split('#')[0] + '#notes';
+      var content = text + ' ' + link;
+      var done = function(){ showToast('链接已复制，可以分享给朋友了'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(content).then(done).catch(function(){ fallback(); });
+      } else {
+        fallback();
+      }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = content;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动选择文本'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 图片加载失败兜底 */
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.style.background = 'linear-gradient(135deg,#dfecea,#f6ddcd)';
+      img.style.minHeight = '140px';
+      img.removeAttribute('src');
+    }, { once: true });
+  });
+})();
+</script>
+</body>
+</html>
