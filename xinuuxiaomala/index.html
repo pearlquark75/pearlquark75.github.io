@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新uu小马拉_新uu小马拉品牌故事_新uu小马拉生活方式</title>
+<meta name="description" content="新uu小马拉是一个倡导轻快出行与亲子陪伴的生活方式品牌，专注小马拉系列选品、骑行文化与社群活动，为城市家庭带来温暖可靠的日常体验。">
+<meta name="keywords" content="新uu小马拉,小马拉,亲子出行,轻快生活,城市骑行">
+<link rel="canonical" href="https://www.xinyouxiaomala.com/">
+<style>
+:root{
+  --brand:#1f6fb8;
+  --brand-deep:#124a7c;
+  --accent:#e88a2d;
+  --accent-soft:#fbe6cd;
+  --ink:#1c2530;
+  --ink-2:#3d4a58;
+  --muted:#6b7a8a;
+  --line:#dfe6ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,63,105,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:clamp(1.08rem,2.2vw,1.28rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0 0 1em;padding-left:1.2em;color:var(--ink-2);}
+li{margin-bottom:.4em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:0 0 8px 0;z-index:999;}
+.skip-link:focus{left:0;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.03em;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#39a0e6);
+  color:#fff;display:grid;place-items:center;font-size:1.02rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,184,.32);
+}
+.logo small{display:block;font-size:.68rem;font-weight:400;color:var(--muted);letter-spacing:.14em;}
+.main-nav{display:flex;gap:.35rem;align-items:center;}
+.main-nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.42rem .7rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf3fb 0%,#f7fbfe 46%,#fdf3e7 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3.4rem;
+}
+.hero-tag{
+  display:inline-block;background:#fff;border:1px solid #cfe2f4;color:var(--brand-deep);
+  font-size:.8rem;letter-spacing:.1em;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,184,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c8dcee;}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:#dceaf6;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(to top,rgba(12,42,70,.82),rgba(12,42,70,0));
+  color:#eaf4fd;font-size:.82rem;padding:1.6rem .9rem .7rem;
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;
+  border-top:1px dashed #cfdfee;padding-top:1.1rem;
+}
+.hero-stats div strong{display:block;font-size:1.3rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.82rem;color:var(--muted);}
+
+/* ===== Section base ===== */
+section{padding:3.2rem 0;}
+.section-head{max-width:52em;margin-bottom:2rem;}
+.section-head .eyebrow{
+  font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;text-transform:uppercase;
+}
+.section-head p{font-size:.98rem;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== Story ===== */
+.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start;}
+.story-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.pill-list{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none;}
+.pill-list li{
+  background:var(--accent-soft);color:#8a4d09;font-size:.8rem;padding:.3rem .8rem;
+  border-radius:999px;margin:0;
+}
+.story-media img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.4rem;border-left:2px solid #cfe2f4;}
+.timeline-item{position:relative;padding:0 0 1.5rem .4rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.72rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #f4d9b6;
+}
+.timeline-item h3{margin-bottom:.25em;color:var(--brand-deep);}
+.timeline-item time{font-size:.8rem;letter-spacing:.06em;color:var(--accent);font-weight:700;}
+
+/* ===== Product cards ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-bar button{
+  border:1px solid #c8dcee;background:#fff;color:var(--brand-deep);
+  padding:.42rem .95rem;border-radius:999px;font-size:.87rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filter-bar button:hover{border-color:var(--brand);}
+.filter-bar button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-bar button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.filter-note{font-size:.85rem;color:var(--muted);margin-left:auto;}
+
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 3px 12px rgba(28,63,105,.06);
+  transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{color:var(--brand-deep);margin-bottom:.4em;}
+.card-body p{font-size:.92rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.6rem;}
+.tag{font-size:.74rem;background:#eef4fa;color:var(--brand-deep);padding:.2rem .6rem;border-radius:6px;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn[data-liked="true"]{background:#fdeee0;color:#b4570c;border-color:#f0c391;}
+.fav-btn[data-fav="true"]{background:#eaf3fb;color:var(--brand-deep);border-color:#bcdaef;}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* ===== Guides / news ===== */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1.2rem 1.3rem;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bcd7ee;box-shadow:0 6px 18px rgba(28,63,105,.08);}
+.news-item header{display:flex;flex-wrap:wrap;gap:.7rem;align-items:baseline;margin-bottom:.35rem;}
+.news-item h3{margin:0;font-size:1.06rem;}
+.news-item time{font-size:.78rem;color:var(--muted);}
+.news-item p{font-size:.93rem;margin-bottom:0;}
+.news-item .read-more{font-size:.85rem;font-weight:600;}
+
+/* ===== FAQ ===== */
+.faq{max-width:56em;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f4f9fd;}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .ico{transition:transform .22s;color:var(--accent);font-size:1.1rem;}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;font-size:.94rem;}
+
+/* ===== Contact / CTA ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 62%,#3b9bdd);
+  color:#eaf4fd;border-radius:22px;padding:2.6rem 2rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#d9ebfa;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta-band .btn-primary:hover{background:var(--accent-soft);color:var(--brand-deep);}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.copy-toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;font-size:.88rem;padding:.6rem 1.2rem;border-radius:999px;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);transition:transform .3s ease;z-index:300;
+  pointer-events:none;
+}
+.copy-toast.show{transform:translate(-50%,0);}
+
+/* ===== Footer ===== */
+.site-footer{background:#0f2c47;color:#b9cfe2;padding:2.8rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#b9cfe2;font-size:.9rem;}
+.site-footer a:hover{color:#f3c48b;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.footer-brand p{font-size:.9rem;color:#9fbcd6;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#8fadc7;
+}
+.back-top{
+  border:1px solid rgba(255,255,255,.3);background:transparent;color:#d6e6f4;
+  border-radius:9px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;
+}
+.back-top:hover{background:rgba(255,255,255,.14);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.6rem;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .story-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;padding:2rem 1.4rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem;gap:.15rem;
+    box-shadow:0 12px 22px rgba(28,63,105,.12);
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.65rem .7rem;border-radius:8px;}
+  .card-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .filter-note{margin-left:0;width:100%;}
+  section{padding:2.4rem 0;}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+  .cta-actions .btn{width:100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="新uu小马拉 首页">
+      <span class="logo-mark" aria-hidden="true">uu</span>
+      <span>新uu小马拉<small>XIN UU · XIAOMALA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#story">品牌故事</a>
+      <a href="#series">小马拉系列</a>
+      <a href="#notes">观察笔记</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系与合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">轻快出行 · 亲子陪伴</span>
+        <h1 id="hero-title">新uu小马拉，<span>让每一次出发都轻快可亲</span></h1>
+        <p class="lead">新uu小马拉围绕城市家庭的日常出行与周末陪伴，打磨小马拉系列选品、路线内容与社群活动。我们相信，好的出行不必遥远，一辆顺手的车、一条熟悉的绿道、一段有人同行的路，就能把普通的一天变得值得记住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览小马拉系列</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 年</strong><span>城市陪伴经验</span></div>
+          <div><strong>28 条</strong><span>周末亲子路线</span></div>
+          <div><strong>4.2 万</strong><span>家庭用户共同选择</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="新uu小马拉亲子骑行队伍在城市绿道上轻快前行" loading="eager" width="900" height="675">
+        <figcaption>新uu小马拉 · 城市绿道亲子骑行日常</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2 id="story-title">从一辆小车开始的新uu小马拉</h2>
+        <p>新uu小马拉的名字来自一个很朴素的场景：孩子骑着小车在前面跑，大人在后面慢慢跟上。正是这种“不赶时间”的节奏，构成了品牌的底色。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-card">
+          <h3>一次周末出行带来的坚持</h3>
+          <p>2019 年秋天，新uu小马拉的创始团队在城郊绿道做了一次家庭出行体验。参与者只有七个家庭，孩子们带着自己的小车，大人们推着备用车、背着水壶。活动结束后，有家长说，这是他们第一次不催孩子“快一点”的周末。</p>
+          <p>这句话后来变成了新uu小马拉的工作方法：先把节奏放慢，再考虑装备。我们不追求把孩子训练成小骑士，而是希望让家庭找到适合自己速度的出行方式。今天，新uu小马拉的业务从选品延伸到路线内容、线下社群和亲子出行顾问服务，但出发点始终没有变。</p>
+          <p>小马拉系列是品牌最具代表性的产品线，覆盖儿童平衡车、亲子辅助推把、轻便头盔与随行收纳配件。每一个环节都围绕“轻快、可亲、耐用”三件事反复打磨，让家长在真实生活里少一点负担，多一点愿意出门的心情。</p>
+          <ul class="pill-list">
+            <li>轻快结构</li>
+            <li>亲子共骑</li>
+            <li>城市绿道</li>
+            <li>安全细节</li>
+            <li>长期陪伴</li>
+          </ul>
+        </div>
+        <div class="story-media">
+          <img src="https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=800&q=70" alt="新uu小马拉品牌工作室里摆放的儿童平衡车与头盔配件" loading="lazy" width="800" height="640">
+          <div class="timeline">
+            <div class="timeline-item">
+              <time datetime="2019-09">2019 年 9 月</time>
+              <h3>第一场家庭出行体验</h3>
+              <p>七个家庭、一条绿道，新uu小马拉的雏形由此形成。</p>
+            </div>
+            <div class="timeline-item">
+              <time datetime="2021-04">2021 年 4 月</time>
+              <h3>小马拉系列正式成型</h3>
+              <p>平衡车、推把与头盔组成第一套完整搭配方案。</p>
+            </div>
+            <div class="timeline-item">
+              <time datetime="2026-06">2026 年 6 月</time>
+              <h3>路线内容全面更新</h3>
+              <p>二十八条城市与近郊路线完成实地复走与安全标注。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES -->
+  <section id="series" class="alt-bg" aria-labelledby="series-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Xiaomala Series</span>
+        <h2 id="series-title">小马拉系列选品，按场景挑更省心</h2>
+        <p>不同家庭面对的路况、年龄和出行时长都不一样。新uu小马拉把小马拉系列拆成若干使用场景，先看场景，再看参数，挑选会轻松很多。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按场景筛选小马拉系列">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="city" aria-pressed="false">城市通勤</button>
+        <button type="button" data-filter="weekend" aria-pressed="false">周末郊野</button>
+        <button type="button" data-filter="gear" aria-pressed="false">随行装备</button>
+        <span class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示 6 款</span>
+      </div>
+      <div class="card-grid" id="seriesGrid">
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=700&q=70" alt="新uu小马拉轻快平衡车在社区道路上的侧面展示" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>小马拉轻快平衡车</h3>
+            <p>低跨点车架搭配轻量轮组，适合社区道路与平整绿道。坐垫高度可调范围大，能陪着孩子长个子。</p>
+            <div class="card-meta">
+              <span class="tag">城市通勤</span>
+              <button type="button" class="like-btn" data-liked="false" aria-label="为小马拉轻快平衡车点赞">♥ <span class="like-count">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="weekend">
+          <img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=700&q=70" alt="新uu小马拉家庭在郊野草地上休息与小马拉推把合影" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>小马拉亲子辅助推把</h3>
+            <p>需要大人陪跑的路段，推把能让节奏更从容。卡扣顺滑，单手可拆，收进后备箱不占地方。</p>
+            <div class="card-meta">
+              <span class="tag">周末郊野</span>
+              <button type="button" class="like-btn" data-liked="false" aria-label="为小马拉亲子辅助推把点赞">♥ <span class="like-count">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=700&q=70" alt="新uu小马拉轻便头盔与随行水壶组合摆放" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>小马拉轻便护具套装</h3>
+            <p>头盔与护膝护肘一体收纳，重量轻、透气好。内衬可拆洗，出汗多的季节也能保持清爽。</p>
+            <div class="card-meta">
+              <span class="tag">随行装备</span>
+              <button type="button" class="like-btn" data-liked="false" aria-label="为小马拉轻便护具套装点赞">♥ <span class="like-count">143</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="新uu小马拉城市骑行中的儿童与家长身影" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>小马拉城市通勤款</h3>
+            <p>为上下学短途设计，车身窄、转向灵活，停放不占空间。前后反光贴让傍晚出行更安心。</p>
+            <div class="card-meta">
+              <span class="tag">城市通勤</span>
+              <button type="button" class="like-btn" data-liked="false" aria-label="为小马拉城市通勤款点赞">♥ <span class="like-count">87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="weekend">
+          <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=700&q=70" alt="新uu小马拉郊野路线上的补给水壶与随行包" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>小马拉随行补水包</h3>
+            <p>可挂在车把前方的小容量包体，放水壶、湿巾和小点心刚刚好。开口朝上，单手取物不打断节奏。</p>
+            <div class="card-meta">
+              <span class="tag">周末郊野</span>
+              <button type="button" class="like-btn" data-liked="false" aria-label="为小马拉随行补水包点赞">♥ <span class="like-count">65</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=700&q=70" alt="新uu小马拉户外收纳袋与折叠坐垫整理展示" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>小马拉折叠收纳袋</h3>
+            <p>回程时把护具、外套和零食一起收好，减少手里拎东西的数量。耐磨面料，脏了直接擦。</p>
+            <div class="card-meta">
+              <span class="tag">随行装备</span>
+              <button type="button" class="like-btn" data-liked="false" aria-label="为小马拉折叠收纳袋点赞">♥ <span class="like-count">54</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Field Notes</span>
+        <h2 id="notes-title">新uu小马拉观察笔记</h2>
+        <p>团队成员在真实路线上的记录与复盘。我们更愿意分享那些“差一点就放弃”的时刻，因为那往往才是出行真正的样子。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <header>
+            <h3>傍晚六点的社区环线，比想象中更适合小马拉</h3>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          </header>
+          <p>我们把周三傍晚的社区环线又走了一遍。太阳落得早，路灯亮起之前那段光线最舒服。新uu小马拉提醒家长把反光贴朝外，速度放慢，孩子在弯道会更稳。这条路线全长约 2.3 公里，中途有两处长椅可以休息，适合刚开始使用小马拉系列的家庭。</p>
+          <a class="read-more" href="#contact">了解路线详情 →</a>
+        </article>
+        <article class="news-item">
+          <header>
+            <h3>头盔不是越厚越好，贴合度才是关键</h3>
+            <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          </header>
+          <p>在门店接待中，我们发现不少家庭习惯“买大一点”。但头盔偏大时会前后晃动，反而影响视线。新uu小马拉建议先量头围，再留出一指左右的余量。小马拉轻便护具套装提供可调节后盘，调整到位后孩子自己就能戴稳。</p>
+          <a class="read-more" href="#contact">预约到店试戴 →</a>
+        </article>
+        <article class="news-item">
+          <header>
+            <h3>一次下雨天的推迟，换来更好的周末</h3>
+            <time datetime="2026-09-21">2026 年 9 月 21 日</time>
+          </header>
+          <p>原定的郊野路线因为连续降雨临时改期。我们没有硬走，而是把活动挪到了下周。新uu小马拉的小马拉社群建议：湿滑路面不勉强出发，把期待留到天气合适的时候。后来那场活动的参与家庭比原计划还多了六组。</p>
+          <a class="read-more" href="#contact">加入社群看通知 →</a>
+        </article>
+        <article class="news-item">
+          <header>
+            <h3>二十八条路线复走完成，新增三处补水点</h3>
+            <time datetime="2026-06-12">2026 年 6 月 12 日</time>
+          </header>
+          <p>新uu小马拉团队用两个月时间重走了全部路线，补充了三处可接水的公共设施，并标注了两段需推行通过的缓坡。地图页面将在本月更新。我们仍然坚持一事：路线信息不追求数量，先把已有的走对。</p>
+          <a class="read-more" href="#contact">索取路线手册 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于新uu小马拉的常见问答</h2>
+        <p>把大家问得最多的问题整理在这里。如果没有找到答案，欢迎通过下方联系方式告诉我们。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">新uu小马拉适合什么年龄段的孩子？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>小马拉系列主要面向 2 至 7 岁的儿童，具体取决于身高与骑行经验。轻快平衡车建议从能独立行走稳当、身高约 85 厘米开始尝试；城市通勤款则更适合已经能控制方向的孩子。到店试骑是最稳妥的判断方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">小马拉系列的护具需要单独购买吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>轻便护具套装可以单独购买，也可以与平衡车组合。我们建议至少配齐头盔，护膝护肘视路况与孩子熟练程度选择。新uu小马拉不在安全件上做减配，请按实际需要搭配。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">如何参加新uu小马拉的周末路线活动？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们每月组织两到三场亲子出行活动，以城市绿道和近郊平缓路线为主。可在联系板块留下联系方式，工作人员会发送当月的活动安排与报名方式。活动名额有限，优先面向小马拉用户家庭。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">车子出现小问题可以维修吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。新uu小马拉提供常规检查与易损件更换服务，轮胎、刹车线和把套等常用件都有备货。非人为损坏的部件在保修期内免费处理，具体以购买凭证为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">和新uu小马拉一起，把周末留出来</h2>
+          <p>无论你想了解小马拉系列的选配建议，还是想加入下一场亲子路线活动，都可以先和我们聊聊。留下你的需求，我们会在两个工作日内回复。</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="mailto:hello@xinyouxiaomala.com">发送邮件咨询</a>
+            <button type="button" class="btn btn-ghost" id="copyLink" style="background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4);">复制本页链接</button>
+          </div>
+        </div>
+        <div>
+          <h3 style="color:#fff;">线下体验点</h3>
+          <p style="color:#d9ebfa;font-size:.93rem;margin-bottom:.6rem;">新uu小马拉城市体验空间<br>每周二至周日 10:00 – 19:00<br>建议提前预约试骑时段</p>
+          <p style="color:#d9ebfa;font-size:.93rem;margin:0;">邮箱：hello@xinyouxiaomala.com<br>社群：搜索“新uu小马拉”加入小马拉同行群</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>新uu小马拉</h3>
+        <p>轻快出行，亲子陪伴。新uu小马拉专注小马拉系列选品与城市亲子路线内容，让普通的一天也有值得记住的片刻。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#series">小马拉系列</a></li>
+          <li><a href="#notes">观察笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门内容</h3>
+        <ul>
+          <li><a href="#series">轻快平衡车怎么挑</a></li>
+          <li><a href="#notes">社区环线出行建议</a></li>
+          <li><a href="#notes">护具贴合度指南</a></li>
+          <li><a href="#contact">周末活动报名</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@xinyouxiaomala.com">hello@xinyouxiaomala.com</a></li>
+          <li><a href="#contact">线下体验点预约</a></li>
+          <li><a href="#faq">售后与维修说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 新uu小马拉 · 保留所有权利</span>
+      <button type="button" class="back-top" id="backTop">回到顶部 ↑</button>
+    </div>
+  </div>
+</footer>
+
+<div class="copy-toast" id="toast" role="status" aria-live="polite">链接已复制</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "新uu小马拉",
+  "alternateName": "Xin UU Xiaomala",
+  "url": "https://www.xinyouxiaomala.com/",
+  "description": "新uu小马拉是倡导轻快出行与亲子陪伴的生活方式品牌，专注小马拉系列选品、城市亲子路线与社群活动。",
+  "slogan": "让每一次出发都轻快可亲",
+  "email": "hello@xinyouxiaomala.com",
+  "foundingDate": "2019",
+  "sameAs": [
+    "https://www.xinyouxiaomala.com/"
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  // 场景筛选
+  var btns = document.querySelectorAll('.filter-bar button[data-filter]');
+  var cards = document.querySelectorAll('#seriesGrid .card');
+  var note = document.getElementById('filterNote');
+  btns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      btns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      note.textContent = '当前显示 ' + shown + ' 款';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(liked){
+        countEl.textContent = Math.max(0, n - 1);
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-label', btn.getAttribute('aria-label').replace('取消点赞','点赞'));
+      }else{
+        countEl.textContent = n + 1;
+        btn.setAttribute('data-liked','true');
+      }
+    });
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll('.card').forEach(function(card){
+    var fav = document.createElement('button');
+    fav.type = 'button';
+    fav.className = 'fav-btn';
+    fav.setAttribute('data-fav','false');
+    fav.textContent = '☆ 收藏';
+    fav.setAttribute('aria-label','收藏这款小马拉产品');
+    fav.addEventListener('click', function(){
+      var on = fav.getAttribute('data-fav') === 'true';
+      fav.setAttribute('data-fav', on ? 'false' : 'true');
+      fav.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      fav.setAttribute('aria-label', on ? '收藏这款小马拉产品' : '取消收藏');
+    });
+    var meta = card.querySelector('.card-meta');
+    if(meta) meta.appendChild(fav);
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          var p = other.nextElementSibling;
+          if(p) p.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? null : panel.scrollHeight + 'px';
+    });
+  });
+
+  // 复制链接 Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给同行的家庭');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享给同行的家庭'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
